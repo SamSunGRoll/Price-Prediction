@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.sqlite3
+backend/instance/
+model/artifacts/*.joblib
+model/artifacts/*.pkl
+uber.csv
+.DS_Store

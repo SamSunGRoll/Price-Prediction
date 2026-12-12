@@ -1,0 +1,1 @@
+(function(){const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;const b=document.getElementById('theme');if(b)b.onclick=()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;localStorage.setItem('theme',n);};})();
